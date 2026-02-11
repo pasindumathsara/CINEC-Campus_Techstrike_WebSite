@@ -1,0 +1,136 @@
+/* Container */
+.join-container-adv {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: #0a1931;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Card */
+.join-card {
+  max-width: 700px;
+  margin: 60px auto;
+  padding: 40px;
+  background: rgba(29, 30, 78, 0.2);
+  backdrop-filter: blur(15px);
+  border-radius: 20px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+
+/* Title */
+.join-title {
+  font-size: 2.3rem;
+  font-weight: 700;
+  color: #3b82f6;
+  margin-bottom: 10px;
+}
+
+.join-title span {
+  color: #3b82f6;
+}
+
+.join-description {
+  font-size: 1.1rem;
+  color: #6789c0;
+  margin-bottom: 30px;
+}
+
+/* Form */
+.join-form-adv {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.input-group {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.input-icon {
+  position: absolute;
+  left: 15px;
+  color: #3b82f6;
+  font-size: 1.2rem;
+}
+
+.join-form-adv input,
+.join-form-adv textarea,
+.join-form-adv select {
+  width: 100%;
+  padding: 14px 15px 14px 45px;
+  border-radius: 12px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.join-form-adv input:focus,
+.join-form-adv textarea:focus,
+.join-form-adv select:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 10px rgba(59, 130, 246, 0.3);
+}
+
+/* Submit Button */
+.submit-btn-adv {
+  padding: 14px;
+  background: linear-gradient(90deg, #094d84, #1e40af);
+  color: white;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.submit-btn-adv:hover {
+  background: linear-gradient(90deg, #1e40af, #3b82f6);
+  transform: scale(1.05);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .join-card {
+    margin: 30px 20px;
+    padding: 30px;
+  }
+}
+
+@media (max-width: 480px) {
+  .join-card {
+    padding: 25px 15px;
+    margin: 30px 15px;
+  }
+
+  .join-title {
+    font-size: 1.8rem;
+  }
+
+  .techstrike-logo {
+    height: 150px;
+    width: 150px;
+  }
+
+  .input-icon {
+    font-size: 1rem;
+  }
+
+  .join-form-adv input,
+  .join-form-adv textarea,
+  .join-form-adv select {
+    font-size: 0.9rem;
+    padding: 12px 12px 12px 40px;
+  }
+}
+
+.techstrike-logo {
+  height: 200px;
+  width: 200px;
+
+}

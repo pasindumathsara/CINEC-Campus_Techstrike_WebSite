@@ -1,0 +1,310 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+html, body {
+  overflow-x: hidden;
+}
+
+
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    /* Optional: Add a subtle background color to make the card stand out */
+    background-color: #f0f2f5; 
+}
+
+.Navbar {
+    width: 100%;
+    max-width: 100%;
+    border-radius: 30px;
+    padding: 0px 100px;  /* can we change nav bar hight and width */
+    display: flex;
+    align-items: center;
+    justify-content: center; /* Center the entire navbar */
+    position: relative;
+    left: -170px;  /* keeps it on top */
+    top: 20px;
+    z-index: 1000;
+    backdrop-filter: blur(0px);
+    transition: all 0.3s ease-in-out;
+    margin: 15px auto; 
+}
+
+.navlogo {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    justify-content: space-around;
+    gap:0px; 
+    height: 150px;
+}
+
+.logo {
+    height: 60px;
+    width: auto;
+    transition: transform 0.3s ease;
+}
+
+.logo:hover {
+    transform: scale(1.05);
+}
+
+.navbar-menu {
+    list-style:none;
+    display: flex;
+    gap: 50px;
+    margin: 0;
+    padding: 0;
+    margin-left:0; 
+    text-align:center;
+  font-family: 'Times New Roman', Times, serif;
+    text-decoration: none; 
+}
+
+.navbar-menu li {
+    cursor: pointer;
+    font-weight: 550;
+    color: #333333;
+    position: relative;
+    left: -80px;
+    transition: color 0.3s ease;
+      text-decoration: none; 
+    
+}
+.navbar-menu li a {
+  text-decoration: none; /* remove underline */
+  color: #d7e2f3;           /* set your desired color */
+  transition: color 0.3s;
+  font-size: 17px;
+}
+.navbar-menu li::after {
+    content: '';
+    width: 0%;
+    height: 2px;
+    background: #007bff;
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    transition: 0.3s;
+}
+
+.navbar-menu li:hover::after {
+    width: 100%;
+}
+
+.navbar-menu li:hover {
+    color: #007bff;
+}
+
+.nav-icons {
+    display: flex;
+    align-items: center;
+    gap: 30px; /*can we Adjust gap between icons */
+    transition: transform 0.3s ease;
+}
+
+.nav-icons.logged-in {
+    transform: none; 
+}
+
+.nav-icon {
+    font-size: 22px;
+    cursor: pointer;
+    color: #ffffff;
+    transition: transform 0.2s, color 0.3s;
+}
+
+.nav-icon:hover {
+    color: #007bff;
+    transform: scale(1.1);
+}
+
+.signup-btn {
+    padding: 8px 18px;
+    background: linear-gradient(45deg, #071029, #071029);
+    color: white;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.signup-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 123, 255, 0.3);
+}
+
+.menu-toggle {
+    display: none;
+    font-size: 26px;
+    cursor: pointer;
+    color: #333;
+    transition: transform 0.3s;
+}
+
+.menu-toggle:hover {
+    transform: rotate(90deg);
+}
+
+
+ .nav-icon-img {
+  width: 22px;        /* change size here */
+  height: 22px;       /* keep same for square shape */
+  margin-left: 15px;
+  cursor: pointer;
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.nav-icon-img:hover {
+  transform: scale(1.2);
+  filter: brightness(1.2);
+}
+
+/* =============================== */
+/* RESPONSIVE STYLING */
+/* =============================== */
+
+/* Large screens (desktops/laptops) */
+@media (min-width: 1025px) {
+  .Navbar {
+    padding: 0 100px;
+    height: 120px;
+  }
+
+  .navbar-menu {
+    display: flex;
+    gap: 50px;
+  }
+
+  .menu-toggle {
+    display: none;
+  }
+}
+
+/* Medium screens (tablets) */
+@media (max-width: 1024px) and (min-width: 600px) {
+  .Navbar {
+    padding: 0 50px;
+    height: 100px;
+  }
+
+  .navlogo img {
+    width: 150px;
+    height: auto;
+  }
+
+  .navbar-menu {
+    gap: 30px;
+  }
+
+  .nav-icons {
+    gap: 15px;
+  }
+
+  .nav-icon-img {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+/* Small screens (mobiles) */
+@media (max-width: 599px) {
+  .Navbar {
+    flex-direction: column;
+    padding: 10px 20px;
+    height: auto;
+    background-color: rgba(10, 5, 42, 0.8);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    position: relative;
+    left: 0px;
+    top: -15px;
+  }
+
+  .navlogo {
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+    height: auto;
+  }
+
+  .navlogo img {
+    width: 120px;
+    height: auto;
+  }
+
+  .menu-toggle {
+    display: block;
+    color: #000;
+    font-size: 28px;
+  }
+
+  .navbar-menu {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+     background-color: rgba(61, 49, 167, 0.2);
+    width: 100%;
+    margin-top: 15px;
+    padding: 10px 0;
+    border-radius: 10px;
+    position: relative;
+    top: -40px;
+  }
+
+  /* Show menu when open */
+  .navbar-menu.active {
+    display: flex;
+  }
+
+  .navbar-menu li {
+    color: #000;
+    font-size: 16px;
+    position: relative;
+    left: 10px;
+    
+  }
+
+  .nav-icons {
+    gap: 10px;
+  }
+
+  .signup-btn {
+    padding: 5px 12px;
+    font-size: 10px;
+    
+  }
+}
+/* Hide desktop icons on mobile */
+.desktop-only {
+  display: flex;
+}
+
+.mobile-auth {
+  display: none;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+
+/* On mobile screens */
+@media (max-width: 599px) {
+  .desktop-only {
+    display: none; /* Hide top icons */
+  }
+
+  .mobile-auth {
+    display: flex; /* Show login/signup inside dropdown */
+    margin-top: 10px;
+  }
+
+  .nav-icon-img {
+    width: 28px;
+    height: 28px;
+  }
+
+  .signup-btn {
+    font-size: 14px;
+    padding: 5px 12px;
+  }
+}
